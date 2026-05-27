@@ -1,0 +1,118 @@
+[
+    {
+        "id": "1",
+        "nombre": "Pechuga de pollo"
+    },
+    {
+        "id": "2",
+        "nombre": "Carne molida"
+    },
+    {
+        "id": "4",
+        "nombre": "Costilla de cerdo"
+    },
+    {
+        "id": "10",
+        "nombre": "Tofu firme"
+    },
+    {
+        "id": "18",
+        "nombre": "Zapallo anco"
+    },
+    {
+        "id": "20",
+        "nombre": "Morrón verde"
+    },
+    {
+        "id": "28",
+        "nombre": "Arroz blanco"
+    },
+    {
+        "id": "51",
+        "nombre": "Orégano seco"
+    },
+    {
+        "id": "54",
+        "nombre": "Perejil fresco"
+    },
+    {
+        "id": "56",
+        "nombre": "Jengibre fresco"
+    },
+    {
+        "id": "60",
+        "nombre": "Caldo de verduras bajo en sodio"
+    },
+    {
+        "id": "61",
+        "nombre": "Caldo de pollo"
+    },
+    {
+        "id": "68",
+        "nombre": "Limón"
+    },
+    {
+        "id": "69",
+        "nombre": "Naranja"
+    },
+    {
+        "id": "79",
+        "nombre": "Cacao en polvo sin azúcar"
+    },
+    {
+        "id": "80",
+        "nombre": "Vainilla esencia"
+    },
+    {
+        "id": "85",
+        "nombre": "Masa para tarta"
+    },
+    {
+        "id": "89",
+        "nombre": "Champiñones"
+    },
+    {
+        "id": "91",
+        "nombre": "Zapallito verde"
+    },
+    {
+        "id": "94",
+        "nombre": "Zucchini"
+    },
+    {
+        "id": "96",
+        "nombre": "Maní"
+    },
+    {
+        "id": "99",
+        "nombre": "Espárragos"
+    },
+    {
+        "id": "101",
+        "nombre": "Seitán"
+    },
+    {
+        "id": "102",
+        "nombre": "Tempeh"
+    },
+    {
+        "id": "104",
+        "nombre": "Edamame"
+    },
+    {
+        "id": "105",
+        "nombre": "Porotos blancos"
+    },
+    {
+        "id": "106",
+        "nombre": "Porotos aduki"
+    },
+    {
+        "id": "107",
+        "nombre": "Arvejas amarillas partidas"
+    },
+    {
+        "id": "108",
+        "nombre": "Lupini"
+    }
+]

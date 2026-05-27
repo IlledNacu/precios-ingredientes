@@ -1,0 +1,62 @@
+[
+    {
+        "id": "10",
+        "nombre": "Tofu firme",
+        "precio": 7900,
+        "mejor_coincidencia_texto": "Tofu Soyland Sabor Finas Hierbas 320 Grs"
+    },
+    {
+        "id": "18",
+        "nombre": "Zapallo anco",
+        "precio": 1299,
+        "mejor_coincidencia_texto": "Zapallo Anco Orgánico x 1.4 Kg"
+    },
+    {
+        "id": "51",
+        "nombre": "Orégano seco",
+        "precio": 600,
+        "mejor_coincidencia_texto": "Orégano 25 Grs Pergola"
+    },
+    {
+        "id": "54",
+        "nombre": "Perejil fresco",
+        "precio": 1599,
+        "mejor_coincidencia_texto": "Perejil Por U"
+    },
+    {
+        "id": "60",
+        "nombre": "Caldo de verduras bajo en sodio",
+        "precio": 5699,
+        "mejor_coincidencia_texto": "Caldo de Verduras 250 Grs Santa Maria"
+    },
+    {
+        "id": "68",
+        "nombre": "Limón",
+        "precio": 1499,
+        "mejor_coincidencia_texto": "Limón X Kg"
+    },
+    {
+        "id": "69",
+        "nombre": "Naranja",
+        "precio": 1499,
+        "mejor_coincidencia_texto": "Naranja Ombligo Elegida Por Kg"
+    },
+    {
+        "id": "79",
+        "nombre": "Cacao en polvo sin azúcar",
+        "precio": 4250,
+        "mejor_coincidencia_texto": "Cacao Extremo Toddy 360 Gr"
+    },
+    {
+        "id": "89",
+        "nombre": "Champiñones",
+        "precio": 3440,
+        "mejor_coincidencia_texto": "Champiñones Enteros Cuisine & Co"
+    },
+    {
+        "id": "99",
+        "nombre": "Espárragos",
+        "precio": 4699,
+        "mejor_coincidencia_texto": "Espárragos Verdes x 420 Grs"
+    }
+]

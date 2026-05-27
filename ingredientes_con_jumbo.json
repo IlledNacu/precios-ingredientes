@@ -1,0 +1,74 @@
+[
+    {
+        "id": "1",
+        "nombre": "Pechuga de pollo",
+        "precio": 332.0,
+        "mejor_coincidencia_texto": "Pechuga De Pollo"
+    },
+    {
+        "id": "2",
+        "nombre": "Carne molida",
+        "precio": 8549.0,
+        "mejor_coincidencia_texto": "Carne Molida Vacuna por Kg"
+    },
+    {
+        "id": "4",
+        "nombre": "Costilla de cerdo",
+        "precio": 453.0,
+        "mejor_coincidencia_texto": "Costilla De Cerdo (barbero Alberto) Sin Atributo Sin Atributo Sin Atributo Sin Atributo"
+    },
+    {
+        "id": "20",
+        "nombre": "Morrón verde",
+        "precio": 3299.0,
+        "mejor_coincidencia_texto": "Pimiento Verde Por Kg"
+    },
+    {
+        "id": "28",
+        "nombre": "Arroz blanco",
+        "precio": 1850.0,
+        "mejor_coincidencia_texto": "Arroz Largo Fino 1 Kg Maximo"
+    },
+    {
+        "id": "80",
+        "nombre": "Vainilla esencia",
+        "precio": 2150.0,
+        "mejor_coincidencia_texto": "Esencia Vainilla Alicante 100 Cc"
+    },
+    {
+        "id": "85",
+        "nombre": "Masa para tarta",
+        "precio": 2650.0,
+        "mejor_coincidencia_texto": "Tapas La Salteña Para Tarta Hojaldradas 400g"
+    },
+    {
+        "id": "91",
+        "nombre": "Zapallito verde",
+        "precio": 4999.0,
+        "mejor_coincidencia_texto": "Zapallito Redondo Por Kg"
+    },
+    {
+        "id": "94",
+        "nombre": "Zucchini",
+        "precio": 1490.0,
+        "mejor_coincidencia_texto": "Zucchini Especiales"
+    },
+    {
+        "id": "102",
+        "nombre": "Tempeh",
+        "precio": 6250.0,
+        "mejor_coincidencia_texto": "Tempeh Vegabundancia De Soja Orgánica 200 Gr"
+    },
+    {
+        "id": "105",
+        "nombre": "Porotos blancos",
+        "precio": 6.69,
+        "mejor_coincidencia_texto": "Porotos Canale  Blancos Lata 350 G"
+    },
+    {
+        "id": "107",
+        "nombre": "Arvejas amarillas partidas",
+        "precio": 9.99,
+        "mejor_coincidencia_texto": "Arvejas Partidas-bsa-un.-1"
+    }
+]

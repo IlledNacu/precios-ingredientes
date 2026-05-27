@@ -1,0 +1,476 @@
+[
+    {
+        "id": "3",
+        "nombre": "Bife de lomo",
+        "precio_promedio": 29999.0,
+        "mejor_coincidencia_texto": "Bife De Chorizo/Lomo Chato Novillito"
+    },
+    {
+        "id": "5",
+        "nombre": "Huevo",
+        "precio_promedio": 2728.33,
+        "mejor_coincidencia_texto": "Huevo Color Gde."
+    },
+    {
+        "id": "6",
+        "nombre": "Atún en lata",
+        "precio_promedio": 5605.5,
+        "mejor_coincidencia_texto": "Atun en Aceite Lata La Campagnola 300 Gr"
+    },
+    {
+        "id": "7",
+        "nombre": "Lentejas",
+        "precio_promedio": 3238.03,
+        "mejor_coincidencia_texto": "Lentejas"
+    },
+    {
+        "id": "8",
+        "nombre": "Garbanzos",
+        "precio_promedio": 1736.09,
+        "mejor_coincidencia_texto": "Garbanzos"
+    },
+    {
+        "id": "9",
+        "nombre": "Porotos negros",
+        "precio_promedio": 1899.34,
+        "mejor_coincidencia_texto": "Porotos Negros Inalpa 300 Gr"
+    },
+    {
+        "id": "11",
+        "nombre": "Tomate perita",
+        "precio_promedio": 2235.5,
+        "mejor_coincidencia_texto": "Tomate Perita"
+    },
+    {
+        "id": "12",
+        "nombre": "Cebolla",
+        "precio_promedio": 2759.0,
+        "mejor_coincidencia_texto": "Cebolla"
+    },
+    {
+        "id": "13",
+        "nombre": "Cebolla morada",
+        "precio_promedio": 2194.5,
+        "mejor_coincidencia_texto": "Cebolla Morada"
+    },
+    {
+        "id": "14",
+        "nombre": "Ajo",
+        "precio_promedio": 1701.5,
+        "mejor_coincidencia_texto": "Ajo Triturado Deshidratado Alicante 50 Gr"
+    },
+    {
+        "id": "15",
+        "nombre": "Zanahoria",
+        "precio_promedio": 1599.0,
+        "mejor_coincidencia_texto": "Zanahoria"
+    },
+    {
+        "id": "16",
+        "nombre": "Papa",
+        "precio_promedio": 4807.71,
+        "mejor_coincidencia_texto": "Papa Negra Sc"
+    },
+    {
+        "id": "17",
+        "nombre": "Batata",
+        "precio_promedio": 1999.0,
+        "mejor_coincidencia_texto": "Batata"
+    },
+    {
+        "id": "19",
+        "nombre": "Morrón rojo",
+        "precio_promedio": 13859.0,
+        "mejor_coincidencia_texto": "Morron Rojo Cubeteado Iqf 1 Kg"
+    },
+    {
+        "id": "21",
+        "nombre": "Apio",
+        "precio_promedio": 2599.0,
+        "mejor_coincidencia_texto": "Apio Paq"
+    },
+    {
+        "id": "22",
+        "nombre": "Choclo",
+        "precio_promedio": 2218.62,
+        "mejor_coincidencia_texto": "Choclo Iqf"
+    },
+    {
+        "id": "23",
+        "nombre": "Espinaca",
+        "precio_promedio": 4267.75,
+        "mejor_coincidencia_texto": "Espinaca Iqf"
+    },
+    {
+        "id": "24",
+        "nombre": "Lechuga",
+        "precio_promedio": 4396.44,
+        "mejor_coincidencia_texto": "Lechuga"
+    },
+    {
+        "id": "25",
+        "nombre": "Brócoli",
+        "precio_promedio": 6544.0,
+        "mejor_coincidencia_texto": "Brocoli"
+    },
+    {
+        "id": "26",
+        "nombre": "Acelga",
+        "precio_promedio": 3113.25,
+        "mejor_coincidencia_texto": "Acelga Iqf"
+    },
+    {
+        "id": "27",
+        "nombre": "Rúcula",
+        "precio_promedio": 1499.0,
+        "mejor_coincidencia_texto": "Rucula"
+    },
+    {
+        "id": "29",
+        "nombre": "Arroz integral",
+        "precio_promedio": 2886.81,
+        "mejor_coincidencia_texto": "Arroz Integral Selec"
+    },
+    {
+        "id": "30",
+        "nombre": "Harina 0000",
+        "precio_promedio": 1289.38,
+        "mejor_coincidencia_texto": "Harina 0000 C/Vit"
+    },
+    {
+        "id": "31",
+        "nombre": "Harina de garbanzo",
+        "precio_promedio": 1699.0,
+        "mejor_coincidencia_texto": "Harina de Garbanzo Sturla 250 Gr"
+    },
+    {
+        "id": "32",
+        "nombre": "Avena",
+        "precio_promedio": 2566.66,
+        "mejor_coincidencia_texto": "Avena Instantanea"
+    },
+    {
+        "id": "33",
+        "nombre": "Fideos spaghetti",
+        "precio_promedio": 2414.6,
+        "mejor_coincidencia_texto": "Fideos Spaghetti"
+    },
+    {
+        "id": "34",
+        "nombre": "Fideos integrales",
+        "precio_promedio": 3305.6,
+        "mejor_coincidencia_texto": "Fideos Spaguetti Integrales Molto 500 Gr"
+    },
+    {
+        "id": "35",
+        "nombre": "Pan rallado",
+        "precio_promedio": 2985.0,
+        "mejor_coincidencia_texto": "Pan Rallado"
+    },
+    {
+        "id": "36",
+        "nombre": "Quinoa",
+        "precio_promedio": 4500.0,
+        "mejor_coincidencia_texto": "Quinoa Pop X50g Planty Doy-50-Gr."
+    },
+    {
+        "id": "37",
+        "nombre": "Leche entera",
+        "precio_promedio": 3943.92,
+        "mejor_coincidencia_texto": "Leche Entera Ilolay 1 Lt"
+    },
+    {
+        "id": "38",
+        "nombre": "Leche descremada",
+        "precio_promedio": 3911.4,
+        "mejor_coincidencia_texto": "Leche Semi Descremada Plenty 1 Lt"
+    },
+    {
+        "id": "39",
+        "nombre": "Leche de almendras",
+        "precio_promedio": 4968.8,
+        "mejor_coincidencia_texto": "Leche De Almendras Biba X500ml"
+    },
+    {
+        "id": "40",
+        "nombre": "Queso rallado",
+        "precio_promedio": 2499.0,
+        "mejor_coincidencia_texto": "Queso Rallado Reggianito"
+    },
+    {
+        "id": "41",
+        "nombre": "Queso crema",
+        "precio_promedio": 5788.56,
+        "mejor_coincidencia_texto": "Queso Crema S/Lactos"
+    },
+    {
+        "id": "42",
+        "nombre": "Yogur natural",
+        "precio_promedio": 2909.27,
+        "mejor_coincidencia_texto": "Yogur Batido Natural"
+    },
+    {
+        "id": "43",
+        "nombre": "Crema de leche",
+        "precio_promedio": 3447.69,
+        "mejor_coincidencia_texto": "Crema De Leche"
+    },
+    {
+        "id": "44",
+        "nombre": "Manteca",
+        "precio_promedio": 4012.28,
+        "mejor_coincidencia_texto": "Manteca Sin Sal"
+    },
+    {
+        "id": "45",
+        "nombre": "Aceite de girasol",
+        "precio_promedio": 6058.28,
+        "mejor_coincidencia_texto": "Aceite de Girasol Dia 1.5 Lt"
+    },
+    {
+        "id": "46",
+        "nombre": "Aceite de oliva",
+        "precio_promedio": 18548.98,
+        "mejor_coincidencia_texto": "Aceite de Oliva Oliovita 1 Lt"
+    },
+    {
+        "id": "47",
+        "nombre": "Sal fina",
+        "precio_promedio": 2912.16,
+        "mejor_coincidencia_texto": "Sal Fina Dia 500 Gr"
+    },
+    {
+        "id": "48",
+        "nombre": "Pimienta negra",
+        "precio_promedio": 3352.92,
+        "mejor_coincidencia_texto": "Pimienta Negra en Grano 50 Gr"
+    },
+    {
+        "id": "49",
+        "nombre": "Pimentón dulce",
+        "precio_promedio": 2531.0,
+        "mejor_coincidencia_texto": "Pimenton Dulce Sobre Alicante 25 Gr"
+    },
+    {
+        "id": "50",
+        "nombre": "Comino",
+        "precio_promedio": 1409.3,
+        "mejor_coincidencia_texto": "Comino Mol Fdv 20g"
+    },
+    {
+        "id": "52",
+        "nombre": "Laurel",
+        "precio_promedio": 1734.38,
+        "mejor_coincidencia_texto": "Laurel en Hojas Alicante 10 Gr"
+    },
+    {
+        "id": "53",
+        "nombre": "Ají molido",
+        "precio_promedio": 761.0,
+        "mejor_coincidencia_texto": "Ají Molido La Parmesana Paq 15 Grm"
+    },
+    {
+        "id": "55",
+        "nombre": "Cúrcuma",
+        "precio_promedio": 9299.0,
+        "mejor_coincidencia_texto": "Toa M Curcuma Pes"
+    },
+    {
+        "id": "57",
+        "nombre": "Vinagre de manzana",
+        "precio_promedio": 3410.81,
+        "mejor_coincidencia_texto": "Vinagre de Manzana Coto 1 Lt"
+    },
+    {
+        "id": "58",
+        "nombre": "Salsa de soja",
+        "precio_promedio": 4717.72,
+        "mejor_coincidencia_texto": "Salsa de Soja Menoyo 250 Ml"
+    },
+    {
+        "id": "59",
+        "nombre": "Mostaza",
+        "precio_promedio": 3484.21,
+        "mejor_coincidencia_texto": "Mostaza Danica 220 Gr"
+    },
+    {
+        "id": "62",
+        "nombre": "Salsa de tomate",
+        "precio_promedio": 1338.0,
+        "mejor_coincidencia_texto": "Salsa de Tomate Tipo Italiana Arcor 340 Gr"
+    },
+    {
+        "id": "63",
+        "nombre": "Tomate triturado",
+        "precio_promedio": 2078.32,
+        "mejor_coincidencia_texto": "Tomate Triturado Dia 950 Gr"
+    },
+    {
+        "id": "64",
+        "nombre": "Azúcar",
+        "precio_promedio": 691.0,
+        "mejor_coincidencia_texto": "Azucar"
+    },
+    {
+        "id": "65",
+        "nombre": "Stevia",
+        "precio_promedio": 7252.88,
+        "mejor_coincidencia_texto": "Ed Pol Stevia 100u"
+    },
+    {
+        "id": "66",
+        "nombre": "Miel",
+        "precio_promedio": 7133.86,
+        "mejor_coincidencia_texto": "Miel EntreNuts 500 Gr"
+    },
+    {
+        "id": "67",
+        "nombre": "Polvo para hornear",
+        "precio_promedio": 1991.3,
+        "mejor_coincidencia_texto": "Polvo para Hornear Royal 50 Gr"
+    },
+    {
+        "id": "70",
+        "nombre": "Banana",
+        "precio_promedio": 2144.5,
+        "mejor_coincidencia_texto": "Banana"
+    },
+    {
+        "id": "71",
+        "nombre": "Manzana",
+        "precio_promedio": 4990.0,
+        "mejor_coincidencia_texto": "Manzana Roja X Ud"
+    },
+    {
+        "id": "72",
+        "nombre": "Palta",
+        "precio_promedio": 5499.0,
+        "mejor_coincidencia_texto": "Palta Hass"
+    },
+    {
+        "id": "73",
+        "nombre": "Nueces",
+        "precio_promedio": 5344.5,
+        "mejor_coincidencia_texto": "Nueces Peladas"
+    },
+    {
+        "id": "74",
+        "nombre": "Almendras",
+        "precio_promedio": 6617.6,
+        "mejor_coincidencia_texto": "Almendras Sin Gluten"
+    },
+    {
+        "id": "75",
+        "nombre": "Semillas de chía",
+        "precio_promedio": 2786.0,
+        "mejor_coincidencia_texto": "Semillas de Chia 100 Gr"
+    },
+    {
+        "id": "76",
+        "nombre": "Coco rallado",
+        "precio_promedio": 1415.75,
+        "mejor_coincidencia_texto": "Coco Rallado Yuspe 25 Gr"
+    },
+    {
+        "id": "77",
+        "nombre": "Harina de almendras",
+        "precio_promedio": 10050.0,
+        "mejor_coincidencia_texto": "Harina de Almendras Dicomere 200 Gr"
+    },
+    {
+        "id": "78",
+        "nombre": "Almidón de maíz",
+        "precio_promedio": 2006.5,
+        "mejor_coincidencia_texto": "Almidon de Maiz Dia 500 Gr"
+    },
+    {
+        "id": "81",
+        "nombre": "Aceitunas negras",
+        "precio_promedio": 3544.12,
+        "mejor_coincidencia_texto": "Aceitunas Negras Vanoli 100 Gr"
+    },
+    {
+        "id": "82",
+        "nombre": "Aceitunas verdes",
+        "precio_promedio": 3946.78,
+        "mejor_coincidencia_texto": "Aceitunas Verdes Vanoli 100 Gr"
+    },
+    {
+        "id": "83",
+        "nombre": "Pasas de uva",
+        "precio_promedio": 8099.0,
+        "mejor_coincidencia_texto": "Pasas de Uva Rubia 1 Kg"
+    },
+    {
+        "id": "84",
+        "nombre": "Tapas de empanada",
+        "precio_promedio": 2614.75,
+        "mejor_coincidencia_texto": "Tapas De Empanadas Espinaca La Saltena X 12 Uni"
+    },
+    {
+        "id": "86",
+        "nombre": "Levadura seca",
+        "precio_promedio": 842.0,
+        "mejor_coincidencia_texto": "Levadura Seca con Masa Madre Levex 13 Gr"
+    },
+    {
+        "id": "87",
+        "nombre": "Aceite de coco",
+        "precio_promedio": 7272.6,
+        "mejor_coincidencia_texto": "Aceite De Coco Cosaco 360ml   "
+    },
+    {
+        "id": "88",
+        "nombre": "Arvejas",
+        "precio_promedio": 1354.98,
+        "mejor_coincidencia_texto": "Arvejas Partidas"
+    },
+    {
+        "id": "90",
+        "nombre": "Berenjena",
+        "precio_promedio": 3499.0,
+        "mejor_coincidencia_texto": "Berenjena"
+    },
+    {
+        "id": "92",
+        "nombre": "Choclo en lata",
+        "precio_promedio": 1958.17,
+        "mejor_coincidencia_texto": "Choclo Cremoso Blanco en Lata Inca 350 Gr"
+    },
+    {
+        "id": "93",
+        "nombre": "Remolacha",
+        "precio_promedio": 4949.0,
+        "mejor_coincidencia_texto": "Remolacha"
+    },
+    {
+        "id": "95",
+        "nombre": "Coliflor",
+        "precio_promedio": 6449.0,
+        "mejor_coincidencia_texto": "Coliflor"
+    },
+    {
+        "id": "97",
+        "nombre": "Semillas de girasol",
+        "precio_promedio": 1814.71,
+        "mejor_coincidencia_texto": "Semillas de Girasol Pipas 18 Gr"
+    },
+    {
+        "id": "98",
+        "nombre": "Queso parmesano",
+        "precio_promedio": 50504.5,
+        "mejor_coincidencia_texto": "Queso Parmesano La Serenisima Paq X Kg Paq-1-Kg "
+    },
+    {
+        "id": "100",
+        "nombre": "Jamón cocido",
+        "precio_promedio": 7759.25,
+        "mejor_coincidencia_texto": "Jamón Cocido Lario12x300 Gs"
+    },
+    {
+        "id": "103",
+        "nombre": "Soja texturizada",
+        "precio_promedio": 1600.0,
+        "mejor_coincidencia_texto": "Soja Texturizada Dicomere Paquete X 350gr"
+    }
+]

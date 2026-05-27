@@ -1,0 +1,78 @@
+[
+    {
+        "id": "1",
+        "nombre": "Pechuga de pollo"
+    },
+    {
+        "id": "2",
+        "nombre": "Carne molida"
+    },
+    {
+        "id": "4",
+        "nombre": "Costilla de cerdo"
+    },
+    {
+        "id": "20",
+        "nombre": "Morrón verde"
+    },
+    {
+        "id": "28",
+        "nombre": "Arroz blanco"
+    },
+    {
+        "id": "56",
+        "nombre": "Jengibre fresco"
+    },
+    {
+        "id": "61",
+        "nombre": "Caldo de pollo"
+    },
+    {
+        "id": "80",
+        "nombre": "Vainilla esencia"
+    },
+    {
+        "id": "85",
+        "nombre": "Masa para tarta"
+    },
+    {
+        "id": "91",
+        "nombre": "Zapallito verde"
+    },
+    {
+        "id": "94",
+        "nombre": "Zucchini"
+    },
+    {
+        "id": "96",
+        "nombre": "Maní"
+    },
+    {
+        "id": "101",
+        "nombre": "Seitán"
+    },
+    {
+        "id": "102",
+        "nombre": "Tempeh"
+    },
+    {
+        "id": "104",
+        "nombre": "Edamame"
+    },
+    {
+        "id": "105",
+        "nombre": "Porotos blancos"
+    },
+    {
+        "id": "106",
+        "nombre": "Porotos aduki"
+    },
+    {
+        "id": "107",
+        "nombre": "Arvejas amarillas partidas"
+    },
+    {
+        "id": "108",
+        "nombre": "Lupini"
+    }
+]
